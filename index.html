@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>얼티미트 3D</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231f49d8'/%3E%3Ccircle cx='16' cy='16' r='12' fill='%23fff'/%3E%3Ccircle cx='16' cy='16' r='8.4' fill='none' stroke='%23c5d4e0'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff6a13'/%3E%3C/svg%3E" />
+    <script type="module" crossorigin src="./assets/index-CYEGRdzr.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CXN7Jkzw.css">
+  </head>
+  <body>
+    <div id="game"></div>
+
+    <div id="hud" class="mode-demo">
+      <div id="hud-scoreboard">
+        <div class="sb-main">
+          <span id="hud-clock" hidden>00:00</span>
+          <span class="sb-team blue"><i></i><span id="hud-team-blue">우리 팀</span></span>
+          <span id="hud-score-blue" class="num">0</span>
+          <span id="hud-score-orange" class="num">0</span>
+          <span class="sb-team orange"><span id="hud-team-orange">상대</span><i></i></span>
+        </div>
+        <div id="hud-score-info"></div>
+      </div>
+
+      <div id="hud-top-right" class="hpanel">
+        <span class="dim"><kbd>H</kbd> 조작법 <kbd>Esc</kbd> 메뉴</span>
+        <span id="hud-fps">-- FPS</span>
+        <span id="hud-gamepad" hidden>🎮 연결됨</span>
+      </div>
+
+      <div id="hud-tutorial" class="hpanel">
+        <div class="top"><b id="hud-tut-title"></b><span id="hud-tut-progress"></span></div>
+        <div id="hud-tut-text"></div>
+      </div>
+
+      <div id="hud-help" class="hpanel">
+        <div class="head">디스크를 들었을 때</div>
+        <div><b>방향키</b> 받을 동료 고르기 (노란 고리가 뜬 선수)</div>
+        <div><b>S</b> 패스 · <b>A</b> 롱 패스 · <b>W</b> 넘기는 패스</div>
+        <div>누른 채 <b>다른 던지기 키</b> = 취소</div>
+        <div><b>Q</b> 동료를 가까이 부르기 · <b>E</b> 깊이 뛰게 하기</div>
+        <div class="head">디스크가 없을 때</div>
+        <div><b>방향키</b> 이동 · <b>E</b> 달리기 · <b>Space</b> 점프</div>
+        <div><b>S</b> 선수 전환 · <b>D</b> 블록 · <b>A</b> 다이빙 블록 (공격 때는 다이빙 캐치)</div>
+        <div class="dim">수비 때 방향키를 놓으면 알아서 따라붙습니다</div>
+        <div class="head">익숙해지면 (고급)</div>
+        <div class="dim"><b>D</b> 포핸드 · 버튼 누른 채 <b>Q</b>/<b>E</b> 휘어 던지기</div>
+        <div class="dim">누른 채 <b>Space</b> 높게 · <b>X</b> 낮게 · <b>Shift</b>+버튼 특수 기술</div>
+        <div class="dim"><b>H</b> 이 안내 숨기기/보이기</div>
+      </div>
+
+      <div id="hud-replay" hidden>REPLAY</div>
+
+      <div id="hud-tag-me" class="tag-name" hidden>
+        <div class="name"></div>
+        <div class="stamina"><div class="fill"></div></div>
+      </div>
+      <div id="hud-tag-mate" class="tag-name" hidden><div class="call">패스!</div><div class="name"></div></div>
+      <div id="hud-tag-holder" class="tag-name" hidden><div class="name"></div></div>
+
+      <canvas id="hud-radar" width="232" height="98"></canvas>
+
+      <div id="hud-card" class="hpanel">
+        <div id="hud-card-face"></div>
+        <div class="top">
+          <span id="hud-card-ovr" class="ovr">80</span>
+          <span class="who">
+            <span id="hud-card-name" class="name"></span>
+            <span id="hud-card-role" class="dim"></span>
+          </span>
+        </div>
+        <div class="stamina"><div id="hud-card-stamina" class="fill"></div></div>
+        <div id="hud-card-stats" class="stats"></div>
+      </div>
+
+      <div id="hud-stall" hidden>
+        <div class="label">STALL</div>
+        <div id="hud-stall-num">1</div>
+      </div>
+
+      <div id="hud-manager" hidden></div>
+      <div id="hud-wind" hidden></div>
+      <div id="hud-intro" hidden></div>
+      <div id="hud-goal" hidden></div>
+      <div id="hud-banner" hidden></div>
+      <div id="hud-status"></div>
+
+      <div id="hud-power" hidden>
+        <div id="hud-power-label">백핸드</div>
+        <div class="power-gauge"><div id="hud-power-fill"></div></div>
+        <div id="hud-power-hint"></div>
+      </div>
+    </div>
+
+    <div id="ui" hidden></div>
+
+  </body>
+</html>

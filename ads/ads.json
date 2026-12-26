@@ -1,0 +1,59 @@
+{
+  "_설명": [
+    "경기장 안의 광고 자리에 들어가는 내용입니다. 이 파일만 고치면 게임을 다시 만들지 않아도 바뀝니다.",
+    "led = 잔디를 두르는 전광 광고판 (한 칸 5.3m x 1m, 그림은 340 x 64 권장)",
+    "hanging = 관중석 난간과 맨 윗단 벽에 거는 현수막 (6:1, 그림은 1024 x 170 권장)",
+    "held = 관중 여럿이 함께 드는 현수막 (6:1, 1024 x 170)",
+    "flag = 관중이 흔드는 깃발 (3:2, 256 x 170), 최대 8개",
+    "placard = 관중이 드는 손 피켓 (3:2, 256 x 170), 최대 8개",
+    "screen = 양 끝 전광판 아랫줄 (768 x 50)",
+    "home = 첫 화면 오른쪽 위의 공지 칸 (그림은 660 x 130 권장), 6초마다 차례로 넘어간다",
+    "칸마다 title(큰 글자), sub(작은 글자), bg(바탕색), fg(글자색), accent(강조색)를 적습니다.",
+    "그림을 쓰려면 이 폴더에 그림을 넣고 image에 파일 이름을 적습니다. 예: { \"image\": \"brand.webp\" }",
+    "그림이 있으면 글자 대신 그림이 칸을 가득 채웁니다."
+  ],
+  "led": [
+    { "title": "ULTIMATE 3D", "bg": "#11233f", "fg": "#ffdf3f" },
+    { "title": "SPIRIT OF THE GAME", "bg": "#1f49d8", "fg": "#ffffff" },
+    { "title": "이적시장 OPEN", "bg": "#f4f5f7", "fg": "#11233f" },
+    { "title": "디스크 컵 대회", "bg": "#ff8a2a", "fg": "#11233f" },
+    { "title": "LAYOUT!", "bg": "#11233f", "fg": "#ff8a3c" },
+    { "title": "프로 리그", "bg": "#1d8f55", "fg": "#ffffff" }
+  ],
+  "hanging": [
+    { "title": "SPIRIT OF THE GAME", "sub": "판정은 선수가, 존중은 모두가", "bg": "#1f49d8", "fg": "#ffffff", "accent": "#ffdf3f" },
+    { "title": "ULTIMATE 3D", "sub": "플라잉 디스크 얼티미트", "bg": "#11233f", "fg": "#ffdf3f", "accent": "#ff8a3c" },
+    { "title": "프로 리그", "sub": "5부에서 1부까지", "bg": "#1d8f55", "fg": "#ffffff", "accent": "#f2c230" },
+    { "title": "디스크 컵", "sub": "지면 끝나는 토너먼트", "bg": "#7a1f3d", "fg": "#ffffff", "accent": "#f0d9a0" },
+    { "title": "이적시장", "sub": "12개 나라의 선수들", "bg": "#f4f5f7", "fg": "#11233f", "accent": "#ff8a2a" },
+    { "title": "친구 대전", "sub": "방 코드로 1대1 대전", "bg": "#5b3fa8", "fg": "#ffffff", "accent": "#ff8a3c" }
+  ],
+  "held": [
+    { "title": "ULTIMATE SUPPORTERS", "bg": "#ffffff", "fg": "#11233f", "accent": "#ff8a2a" },
+    { "title": "SPIRIT OF THE GAME", "bg": "#11233f", "fg": "#ffffff", "accent": "#ffdf3f" }
+  ],
+  "flag": [
+    { "title": "ULTIMATE", "bg": "#11233f", "fg": "#ffdf3f" },
+    { "title": "SPIRIT", "bg": "#1f49d8", "fg": "#ffffff" },
+    { "title": "디스크 컵", "bg": "#7a1f3d", "fg": "#f0d9a0" },
+    { "title": "프로 리그", "bg": "#1d8f55", "fg": "#ffffff" }
+  ],
+  "placard": [
+    { "title": "레이아웃!", "bg": "#ffffff", "fg": "#d0342c" },
+    { "title": "D-BLOCK", "bg": "#fff3a6", "fg": "#1b1e24" },
+    { "title": "승리하자", "bg": "#ffffff", "fg": "#1f49d8" },
+    { "title": "GO DEEP", "bg": "#ffd9e5", "fg": "#8a1f4d" },
+    { "title": "HUCK IT", "bg": "#ffffff", "fg": "#1b1e24" },
+    { "title": "SPIRIT", "bg": "#d8f3df", "fg": "#14613a" }
+  ],
+  "home": [
+    { "title": "디스크 컵", "sub": "16팀 토너먼트 참가 접수 중", "bg": "#7a1f3d", "fg": "#ffffff", "accent": "#f0d9a0" },
+    { "title": "국가대표전", "sub": "12개 나라 대표팀 선택 가능", "bg": "#14307f", "fg": "#ffffff", "accent": "#ffb27d" },
+    { "title": "팀 전술", "sub": "대형 5종 · 지역 수비 2종", "bg": "#1d6f45", "fg": "#ffffff", "accent": "#cfe9d3" }
+  ],
+  "screen": [
+    { "title": "ULTIMATE 3D", "bg": "#11233f", "fg": "#8fa0b3" },
+    { "title": "SPIRIT OF THE GAME", "bg": "#1f49d8", "fg": "#ffffff" },
+    { "title": "디스크 컵 대회", "bg": "#7a1f3d", "fg": "#f0d9a0" }
+  ]
+}
